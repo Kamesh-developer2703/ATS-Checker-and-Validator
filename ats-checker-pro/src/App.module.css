@@ -1,0 +1,27 @@
+.appWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainContent {
+  flex-grow: 1;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.centeredLoader {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.errorBox {
+  max-width: 42rem; /* Corresponds to max-w-xl */
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-radius: 0.375rem;
+  text-align: center;
+}

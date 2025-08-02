@@ -1,0 +1,39 @@
+.heroSection {
+  text-align: center;
+  /* Add significant vertical padding to give it space */
+  padding: 4rem 1rem; 
+}
+
+.title {
+  font-size: 3rem; /* text-5xl */
+  font-weight: 800; /* font-extrabold */
+  letter-spacing: -0.025em; /* tracking-tight */
+  line-height: 1.1;
+  color: var(--text-color-dark);
+}
+
+/* Make font larger on bigger screens */
+@media (min-width: 640px) {
+  .title {
+    font-size: 3.75rem; /* sm:text-6xl */
+  }
+}
+
+/* This allows the two parts of the title to stack cleanly */
+.title span {
+  display: block;
+}
+
+/* This applies our primary color to the second part of the title */
+.highlight {
+  color: var(--primary-color);
+}
+
+.subtitle {
+  /* Give it some space from the title */
+  margin: 1.5rem auto 0;
+  /* Constrain its width so lines don't get too long */
+  max-width: 36rem; /* max-w-lg */
+  font-size: 1.25rem; /* text-xl */
+  color: var(--text-color-light);
+}

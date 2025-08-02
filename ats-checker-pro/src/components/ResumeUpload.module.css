@@ -1,0 +1,44 @@
+.dropzone {
+  max-width: 42rem;
+  margin: 2rem auto 0;
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 1.5rem;
+  border: 2px dashed var(--border-color);
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+  text-align: center;
+}
+
+.dropzone:hover,
+.active {
+  background-color: var(--primary-color-light);
+  border-color: var(--primary-color);
+}
+
+.uploadIcon {
+  margin: 0 auto;
+  height: 3rem;
+  width: 3rem;
+  color: #9ca3af; /* gray-400 */
+}
+
+.promptText {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+  color: var(--text-color-light);
+}
+
+.fileInfo {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: #6b7280; /* gray-500 */
+}
+
+.loadingText {
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
